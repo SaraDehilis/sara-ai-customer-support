@@ -1,0 +1,24 @@
+[project]
+name = "ai-customer-support"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "agentmail>=2.0.26",
+    "fastapi-cloud-cli>=0.29.3",
+    "fastapi[standard]>=0.165.0",
+    "langchain-agentmail[webhooks]>=0.1.0",
+    "psycopg[binary]>=3.3.9",
+    "pydantic-ai-slim[google]>=2.71.0",
+    "pydantic-settings>=2.16.3",
+    "python-dotenv>=1.2.4",
+    "uvicorn>=0.54.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "nest-asyncio>=1.6.0",
+    "pydantic-evals>=2.71.0",
+]
